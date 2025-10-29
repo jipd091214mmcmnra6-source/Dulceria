@@ -1,0 +1,273 @@
+/* PALETA DE COLORES PASTEL PURA (SIN AZUL):
+   - --rosa-fuerte: #F9A4B4 (Rosa Vibrante/Chicle)
+   - --rosa-claro: #FFD9E0 (Rosa Bebé)
+   - --morado-fuerte: #8C52FF (Morado Lavanda Profundo)
+   - --morado-suave: #D5B4ED (Lavanda Claro)
+   - --beige-crema: #FCF5E5 (Crema/Base)
+   - --salmon-claro: #FFD4C2 (Salmón Suave)
+   - --gris-texto: #555555 (Gris para texto)
+*/
+
+:root {
+    --rosa-fuerte: #F9A4B4;
+    --rosa-claro: #FFD9E0;
+    --morado-fuerte: #8C52FF;
+    --morado-suave: #D5B4ED;
+    --beige-crema: #FCF5E5;
+    --salmon-claro: #FFD4C2;
+    --gris-texto: #555555;
+    --sombra-dulce: rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos Generales y Tipografía */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--beige-crema); /* Fondo Principal Beige */
+    color: var(--gris-texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    color: var(--morado-fuerte); /* Títulos en Morado Fuerte para contraste */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 1. Header y Navegación */
+header {
+    background-color: var(--rosa-claro); 
+    padding: 20px 50px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px var(--sombra-dulce);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2em; 
+    font-weight: 700;
+    color: var(--morado-fuerte); 
+}
+
+nav a {
+    margin-left: 25px;
+    font-weight: 600;
+    padding: 8px 15px;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    background-color: var(--morado-suave);
+    color: white;
+}
+
+/* Sección Hero (Bienvenida) */
+.hero {
+    background-color: var(--salmon-claro); 
+    text-align: center;
+    padding: 120px 20px; 
+    margin-bottom: 70px; /* Mayor separación */
+    box-shadow: 0 8px 20px var(--sombra-dulce);
+}
+
+.hero h1 {
+    font-size: 3.5em; 
+    color: var(--rosa-fuerte); 
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+    margin-bottom: 15px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--morado-fuerte); 
+    color: white;
+    padding: 15px 30px; 
+    margin-top: 20px;
+    border-radius: 40px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 6px 10px var(--sombra-dulce);
+}
+
+.cta-button:hover {
+    background-color: #6A38CC; 
+    transform: translateY(-3px);
+}
+
+/* 2. Estilos Comunes para Secciones (Mayor Separación) */
+.seccion-principal {
+    padding: 60px 50px; 
+    max-width: 1200px;
+    margin: 0 auto 80px auto; /* Aún más margen entre secciones */
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px var(--sombra-dulce);
+    text-align: center; 
+}
+
+.seccion-principal h2 {
+    margin-bottom: 40px; 
+    font-size: 2.5em;
+    border-bottom: 3px solid var(--rosa-claro); 
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* 3. Estilos de Inicio de Sesión: CENTRADO DE PANTALLA Y FORMULARIO LIMPIO */
+#inicio-sesion {
+    /* Eliminamos el estilo de seccion-principal para centrar esto a pantalla completa */
+    padding: 0;
+    margin: 0;
+    background-color: var(--beige-crema); 
+    height: 100vh; /* Ocupa toda la altura de la vista */
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; /* Centrado vertical */
+    align-items: center; /* Centrado horizontal */
+    box-shadow: none; 
+}
+
+.formulario-container {
+    max-width: 400px;
+    padding: 50px; /* Mayor padding para que "respire" */
+    background-color: white; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+}
+
+.formulario-container h3 { 
+    font-size: 1.5em;
+    color: var(--rosa-fuerte);
+    margin-bottom: 30px;
+}
+
+.formulario-container input[type="email"],
+.formulario-container input[type="password"] {
+    width: 100%; 
+    padding: 15px; 
+    margin-bottom: 20px; 
+    border: 1px solid var(--rosa-claro);
+    border-radius: 8px; 
+    box-sizing: border-box;
+    font-size: 1em;
+    text-align: center; 
+    transition: border-color 0.3s;
+}
+
+.formulario-container input[type="email"]:focus,
+.formulario-container input[type="password"]:focus {
+    border-color: var(--morado-suave); 
+    outline: none;
+}
+
+.submit-button {
+    width: 80%; 
+    background-color: var(--rosa-fuerte); /* Botón en Rosa Fuerte */
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 30px; /* Completamente redondeado */
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #E68A9A;
+    transform: translateY(-1px);
+}
+
+/* 4. Estilos de Productos */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Tarjetas un poco más grandes */
+    gap: 40px; 
+}
+
+.producto-card {
+    background-color: var(--beige-crema);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px var(--sombra-dulce);
+    transition: transform 0.4s;
+    border-top: 5px solid var(--rosa-fuerte);
+}
+
+.producto-card:nth-child(2n) {
+    border-top-color: var(--morado-suave); 
+}
+
+.producto-card .precio {
+    color: var(--rosa-fuerte);
+}
+
+.producto-card button {
+    background-color: var(--morado-suave);
+    color: white;
+    font-weight: 700;
+}
+
+.producto-card button:hover {
+    background-color: var(--morado-fuerte);
+}
+
+/* 5. Estilos de Ventas (Tabla) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background-color: var(--rosa-fuerte); 
+    color: white;
+    font-weight: 700;
+}
+
+table tbody tr:hover {
+    background-color: var(--morado-suave); 
+    color: white;
+}
+
+/* 6. Estilos de Administrador */
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; 
+}
+
+.admin-card {
+    background-color: var(--salmon-claro);
+    padding: 35px;
+    transition: transform 0.3s;
+}
+
+.admin-card:hover {
+    transform: scale(1.03); 
+    background-color: #FFBFA8;
+}
+
+.admin-card h3 {
+    color: var(--morado-fuerte);
+    border-bottom: 2px solid var(--morado-suave);
+}
+
+/* 7. Footer */
+footer {
+    background-color: var(--morado-fuerte); 
+    color: white;
+    padding: 30px 0; 
+}

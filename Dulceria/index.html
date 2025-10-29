@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Crunch - Tu Dulcería Online</title> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">CANDY SHOPPE</div>
+        <nav>
+            <a href="#inicio-sesion">Iniciar Sesión</a>
+            <a href="#productos">Productos</a>
+            <a href="#ventas">Ventas</a>
+            <a href="#administrador">Admin</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>¡Bienvenido a Nuesta Dulceria!</h1>
+        <p>Los dulces más ricos.</p>
+        <a href="#productos" class="cta-button">Ver Nuestros Productos</a>
+    </section>
+
+    <section id="inicio-sesion" class="seccion-login">
+        <div class="formulario-container">
+            <h3>¡Bienvenido de Vuelta!</h3>
+            <form action="#">
+                <input type="email" placeholder="Correo Electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit" class="submit-button">ENTRAR</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="productos" class="seccion-principal">
+        <h2>🛍️ Productos Destacados</h2>
+        <div class="grid-productos">
+            <div class="producto-card">
+                <h3>Malvaviscos Arcoíris</h3>
+                <p>Suaves y esponjosos con un toque de vainilla. 🌈</p>
+                <span class="precio">$5.00</span>
+                <button>Añadir</button>
+            </div>
+            <div class="producto-card">
+                <h3>Chocolates Rosas</h3>
+                <p>Chocolate blanco con fresas liofilizadas. 🍓</p>
+                <span class="precio">$8.50</span>
+                <button>Añadir</button>
+            </div>
+            <div class="producto-card">
+                <h3>Gomitas Moradas</h3>
+                <p>Sabor a uva y mora azul, ¡súper ácidas! 🍇</p>
+                <span class="precio">$4.25</span>
+                <button>Añadir</button>
+            </div>
+             <div class="producto-card">
+                <h3>Caramelos Beige</h3>
+                <p>Caramelos cremosos de dulce de leche. 🍮</p>
+                <span class="precio">$6.00</span>
+                <button>Añadir</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="ventas" class="seccion-principal">
+        <h2>💰 Registro de Ventas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Venta</th>
+                    <th>Cliente</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#001</td>
+                    <td>Sofía L.</td>
+                    <td>Malvaviscos Arcoíris</td>
+                    <td>5</td>
+                    <td>$25.00</td>
+                </tr>
+                <tr>
+                    <td>#002</td>
+                    <td>Juan C.</td>
+                    <td>Chocolates Rosas</td>
+                    <td>2</td>
+                    <td>$17.00</td>
+                </tr>
+                <tr>
+                    <td>#003</td>
+                    <td>Carla M.</td>
+                    <td>Gomitas Moradas</td>
+                    <td>10</td>
+                    <td>$42.50</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="administrador" class="seccion-principal">
+        <h2>🛠️ Panel de Administrador</h2>
+        <div class="admin-grid">
+            <div class="admin-card">
+                <h3>Gestión de Productos</h3>
+                <p>Añadir, editar o eliminar inventario.</p>
+            </div>
+            <div class="admin-card">
+                <h3>Gestión de Clientes</h3>
+                <p>Ver información detallada de clientes (Ej. Sofía L., Juan C., etc.).</p>
+            </div>
+            <div class="admin-card">
+                <h3>Reportes de Ventas</h3>
+                <p>Generar informes mensuales y anuales.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <center><p>&copy; 2025 Candy Shoppe. Todos los derechos reservados.</p></center>
+    </footer>
+
+</body>
+</html>
